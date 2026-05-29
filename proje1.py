@@ -18,7 +18,6 @@ def girdi_al_ve_dogrula():
     print("\n[BAŞARILI] Girdiler doğrulandı ve bant oluşturuldu.")
     print(f"Oluşturulan Bant: {turing_bandi}")
     
-    # KİLİT NOKTA: Makinenin kurulabilmesi için iki sayıyı AYRI AYRI dışarı fırlatıyoruz
     return birinci_sayi, ikinci_sayi
 
 
@@ -131,7 +130,7 @@ class TuringMachineMultiplier:
 girdiler = girdi_al_ve_dogrula()
 
 if girdiler is not None:
-    sayi1, sayi2 = girdiler  # Yukarıdan gelen iki ayrı sayı değişkenlere dağıtıldı
+    sayi1, sayi2 = girdiler
     
     tm = TuringMachineMultiplier(sayi1, sayi2)
     
